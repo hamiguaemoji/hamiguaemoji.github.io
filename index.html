@@ -367,6 +367,7 @@ footer b{color:var(--ink-2)}
   function sync(){
     var y = window.scrollY + 140, idx = -1;
     secs.forEach(function(el, i){ if (el && el.offsetTop <= y) idx = i; });
+    if (idx < 0) idx = 0;   // 页面顶部时高亮第一个栏目
     links.forEach(function(a, i){ a.classList.toggle('on', i === idx); });
   }
   window.addEventListener('scroll', sync, { passive: true });
