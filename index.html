@@ -9,8 +9,8 @@
 <link rel="icon" type="image/png" href="/melon.png">
 <style>
   *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-  :root{--bg:#0a0c12;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);
-        --tx:#e8ecf4;--dim:#8c99aa;--cy:#00d4ff;--pu:#7b2ff7;
+  :root{--bg:#0a0c12;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.08);
+        --tx:#F2F2F7;--dim:rgba(235,235,245,.6);--cy:#00d4ff;--pu:#7b2ff7;
         --grad:linear-gradient(135deg,#7b2ff7,#00d4ff);--mono:Consolas,"JetBrains Mono",monospace}
   body{background:var(--bg);color:var(--tx);font:16px/1.78 -apple-system,"PingFang SC","Noto Sans SC",sans-serif;
        padding:0 18px 60px;max-width:900px;margin:0 auto;overflow-x:hidden}
@@ -19,8 +19,8 @@
         background:radial-gradient(ellipse at 15% 0%,rgba(123,47,247,.18),transparent 50%),
                    radial-gradient(ellipse at 85% 10%,rgba(0,212,255,.12),transparent 50%)}
   .bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0;
-       border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(10,12,18,.92);
-       backdrop-filter:blur(12px);z-index:10}
+       border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(28,28,30,.72);
+       backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);z-index:10}
   .brand{font-weight:800;font-size:16px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
   .bar a.contact{font-size:13.5px;color:var(--tx);border:1px solid var(--line);padding:8px 14px;border-radius:10px}
 
